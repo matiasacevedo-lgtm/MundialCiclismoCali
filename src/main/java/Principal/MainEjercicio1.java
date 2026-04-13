@@ -3,14 +3,17 @@
  */
 
 package Principal;
-
+import Vista.VistaCompetencia;
 /**
  *
  * @author HP
  */
-public class Corte2_1Actividad {
+
+
+public class MainEjercicio1 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        VistaCompetencia vista = new VistaCompetencia();
+        vista.iniciar();
     }
 }
